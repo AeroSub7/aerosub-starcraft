@@ -1,6 +1,49 @@
+:root {
+    --maincolor: lightgreen;
+    --secondarycolor: white;
+
+}
+
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
+header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    background-color: var(--maincolor);
+    padding: 1rem;
+    justify-content: space-around;
+}
+
+nav a {
+    font-size: 1.5rem;
+}
+
+h1 {
+    padding: .5rem;
+    text-align: center;
+}
+
+section {
+    padding: .5rem;
+    text-align: center;
+}
+
+footer {
+    background-color: var(--maincolor);
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
